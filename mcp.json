@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Luceta": {
+      "command": "uvx",
+      "args": ["elevenlabs-mcp"],
+      "env": {
+        "ELEVENLABS_API_KEY": "sk_a21fa71233ed4462b6fbcace8b870842cc1f6524a5aca66d",
+        "ELEVENLABS_MCP_BASE_PATH": "/Users/harsh/Desktop/testing/output"
+      }
+    }
+  }
+}
+
